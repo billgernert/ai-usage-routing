@@ -1,0 +1,7 @@
+{
+  "author_order": ["provider-a", "provider-b"],
+  "concurrent_limit": {"provider-a": 2, "provider-b": 2},
+  "max_observation_age_minutes": 90,
+  "reserve_percent": {"provider-a": 20, "provider-b": 20},
+  "reviewer_for": {"provider-a": "provider-b", "provider-b": "provider-a"}
+}

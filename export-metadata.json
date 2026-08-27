@@ -1,0 +1,15 @@
+{
+  "description": "Fail-closed AI subscription admission, cross-provider review capacity, and accounting.",
+  "export_date": "2026-08-27",
+  "homepage": "https://billgernert.com/projects/api-to-usage/",
+  "license": "Apache-2.0",
+  "name": "ai-usage-routing",
+  "topics": [
+    "ai",
+    "capacity-planning",
+    "quota",
+    "routing",
+    "observability",
+    "python"
+  ]
+}
